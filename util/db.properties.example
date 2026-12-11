@@ -1,0 +1,7 @@
+# FleetFlow Database Configuration (MySQL 8)
+# Copy this file to util/db.properties and fill in your local MySQL credentials.
+hostname=localhost
+dbname=FleetFlowDB
+username=root
+password=your_mysql_password
+port=3306
